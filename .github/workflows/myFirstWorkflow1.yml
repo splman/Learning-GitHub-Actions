@@ -16,10 +16,14 @@ jobs:
           uses: actions/checkout@v6.1.0
         - name: step-3
           run: |
-            pwd 
+            echo 'pwd' >> myartefact.txt
             ls -ltr
             hostname
-         
+        - name: artefaact
+          uses: actions/upload-artifact@v7
+          with:
+            name: single file
+            path: ./myartefact.txt
         
             
           
