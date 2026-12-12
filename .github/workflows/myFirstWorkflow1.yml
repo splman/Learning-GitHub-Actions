@@ -13,7 +13,7 @@ jobs:
             ls -ltr
             hostname
         - name: Checkout
-          uses: ctions/checkout@v6.1.0
+          uses: actions/checkout@v6.1.0
         - name: step-3
           run: |
             pwd 
