@@ -1,48 +1,25 @@
 name: my-first-workflow1
 # To get a triger
 on:
-  schedule:
-    - cron: "7,12 * * * *"
-  workflow_dispatch: 
+  push:
 jobs:
     job1:
       name: JOB1
       runs-on: ubuntu-latest
       steps:
-        - name: Running single commans
-          run: echo "This is my flow"
-        - name: Chceking OS Release
-          run: cat /etc/os-release
-        - name: Calling Sleep  
-          run: sleep 1
-    job2:
-      name: JOB2
-      runs-on: ubuntu-latest
-      steps:
-        - name: Hostname
-          run: hostname
-        - name: running multipe cmd
+        - name: Step-1
           run: |
-            echo "Hi from Maciej"
-            echo "Current is dat 'date'"
-            sleep 1
-    job3:
-      name: JOB3
-      needs: job1
-      runs-on: windows-latest
-      steps:
-        - name: Job with single dependency
-          run: sleep 10
-        - name: checkong Runner Info
-          shell: pwsh
-          run: get-computerinfo
-    job4:
-        name: JOB4
-        needs: [job1,job2,job3]
-        runs-on: ubuntu-latest
-        steps:
-          -  name: Job for multiple dependncy
-             run: sleep 10
+            pwd 
+            ls -ltr
+            hostname
+        - name: Checkout
+          uses: ctions/checkout@v6.1.0
+        - name: step-3
+          run: |
+            pwd 
+            ls -ltr
+            hostname
+         
         
             
           
