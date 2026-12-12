@@ -11,5 +11,19 @@ jobs:
           run: echo "This is my flow"
         - name: Chceking OS Release
           run: cat /etc/os-release
-        
-      
+        - name: Calling Sleep  
+          run: sleep 20
+    job2:
+      name: JOB2
+      runs-on: ubuntu-latest
+      steps:
+        - name: Hostname
+          run: hostnam
+        - name: running multipe cmd
+          run: |
+            echo "Hi from Maciej"
+            echo "Current is dat 'date'"
+            sleep 20
+            
+            
+          
