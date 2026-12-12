@@ -27,10 +27,13 @@ jobs:
     job3:
       name: JOB3
       needs: job1
-      runs-on: ubuntu-latest
+      runs-on: windows-latest
       steps:
         - name: Job with single dependency
           run: sleep 10
+        - name: checkong Runner Info
+          shell: pwsh
+          run: get-computerinfo
     job4:
         name: JOB4
         needs: [job1,job2,job3]
