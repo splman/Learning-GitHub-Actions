@@ -1,0 +1,3 @@
+name: my-first-workflow1
+# To get a triger
+on: push
