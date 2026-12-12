@@ -3,7 +3,7 @@ name: my-first-workflow1
 on:
   schedule:
     - cron: "*/6 * * * *"
-   workflow_dispatch: 
+  workflow_dispatch: 
 jobs:
     job1:
       name: JOB1
