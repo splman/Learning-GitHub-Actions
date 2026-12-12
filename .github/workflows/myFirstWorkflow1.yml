@@ -10,6 +10,6 @@ jobs:
         - name: Running single commans
           run: echo "This is my flow"
         - name: Chceking OS Release
-          run: cat/etc/os-relaease
+          run: cat /etc/os-relaease
         
       
