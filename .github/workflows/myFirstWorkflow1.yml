@@ -1,8 +1,8 @@
 name: my-first-workflow1
 # To get a triger
-on: 
+on:
    schedule:
-     - cron: - cron: "*/5 * * * *"
+     - cron: "*/5 * * * *"
    workflow_dispatch: 
 jobs:
     job1:
