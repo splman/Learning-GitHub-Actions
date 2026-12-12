@@ -2,8 +2,8 @@ name: my-first-workflow1
 # To get a triger
 on: 
    schedule:
-     - cron: "*/1 * * * *"
-
+     - cron: "5 * * * *"
+   workflow_dispatch: 
 jobs:
     job1:
       name: JOB1
@@ -14,7 +14,7 @@ jobs:
         - name: Chceking OS Release
           run: cat /etc/os-release
         - name: Calling Sleep  
-          run: sleep 20
+          run: sleep 1
     job2:
       name: JOB2
       runs-on: ubuntu-latest
@@ -25,7 +25,7 @@ jobs:
           run: |
             echo "Hi from Maciej"
             echo "Current is dat 'date'"
-            sleep 20
+            sleep 1
     job3:
       name: JOB3
       needs: job1
