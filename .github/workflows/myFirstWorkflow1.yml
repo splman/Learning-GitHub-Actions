@@ -1,3 +1,15 @@
 name: my-first-workflow1
 # To get a triger
 on: push
+
+jobs:
+    job1:
+      name: JOB1
+      runs-on: ubuntu-latest
+      steps:
+        - name: Running single commans
+          run: echo "This is my flow"
+        - name: Chceking OS Release
+          run: cat/etc/os-relaease
+        
+      
