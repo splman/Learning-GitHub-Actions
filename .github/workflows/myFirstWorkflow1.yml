@@ -25,6 +25,13 @@ jobs:
           with:
             name: single file
             path: ./myartefact.txt
+        - name: uload working-directory
+          uses: actions/upload-artifact@v7
+          with:
+            name: directory_artefact
+            path: artefaact/
+          
+          
         
             
           
